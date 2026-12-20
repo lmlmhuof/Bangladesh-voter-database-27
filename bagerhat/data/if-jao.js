@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:jao"]={"jaoyad":[186172,224958],"jaohor":[352164],"jaor":[675965],"jaoladar":[1354455]};

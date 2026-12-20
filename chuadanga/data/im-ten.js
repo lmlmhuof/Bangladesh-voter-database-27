@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ten"]={"tenu":[883753,456],"tenesa":[958304]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:may"]={"mayomur":[21874],"mayar":[164919],"mayojul":[416331],"mayadhor":[568543,4319],"mayonudin":[698842,127554],"mayen":[832190],"mayon":[930138]};

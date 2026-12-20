@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ipa"]={"ipa":[553358],"ipaton":[570546],"iparon":[573641],"ipajul":[575992]};

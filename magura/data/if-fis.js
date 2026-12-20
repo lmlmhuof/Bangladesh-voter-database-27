@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fis"]={"fisa":[248918]};

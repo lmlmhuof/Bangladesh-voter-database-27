@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:met"]={"metri":[60247,3259,278282],"metara":[489503]};

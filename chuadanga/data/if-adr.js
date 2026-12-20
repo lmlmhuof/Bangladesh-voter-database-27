@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:adr"]={"adrop":[307445],"adrorup":[414416]};

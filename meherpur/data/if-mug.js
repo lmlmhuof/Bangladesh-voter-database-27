@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:mug"]={"mugol":[32629],"mugobul":[159151,5732,98439,193083],"muga":[315985]};

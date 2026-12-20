@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rui"]={"ruisodin":[110888],"ruitula":[223919]};

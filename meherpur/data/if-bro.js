@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:bro"]={"brojendr":[34409],"brotin":[196237,158],"brojogopal":[223270],"brojo":[273114],"brojen":[356681,165549],"brono":[505464,256]};

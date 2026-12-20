@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ger"]={"geroful":[61455],"geru":[498880,2,2],"gerina":[553531],"gerila":[564698]};

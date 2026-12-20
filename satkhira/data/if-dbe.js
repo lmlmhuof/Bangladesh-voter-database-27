@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dbe"]={"dberajotulah":[903917,8]};

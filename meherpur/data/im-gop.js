@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:gop"]={"gopali":[191472,31023],"gopi":[197295,211,66947],"gopiron":[384277,68066],"gopijan":[414130],"gopalojan":[494069],"gopal":[504386]};

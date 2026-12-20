@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:imo"]={"imojan":[51809],"imotafon":[88443],"imon":[98613],"imomon":[127655],"imomot":[211242],"imoran":[247153],"imo":[455762]};

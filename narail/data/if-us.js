@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:us"]={"us":[274967,2]};

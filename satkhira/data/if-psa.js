@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:psa"]={"psalj":[44994],"psabdi":[50717,754731,312058],"psa":[99409,146393,273913,417479],"psabodi":[879952],"psamodi":[1117651]};

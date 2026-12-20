@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ehu"]={"ehud":[706764,38887]};

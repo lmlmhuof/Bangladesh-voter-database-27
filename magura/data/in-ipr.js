@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ipr"]={"ipran":[599504]};

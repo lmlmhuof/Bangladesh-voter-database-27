@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:hog"]={"hogok":[632910],"hogen":[939507,186788],"hogaoladar":[1050973]};

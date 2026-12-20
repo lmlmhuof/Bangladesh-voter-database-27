@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rni"]={"rnimol":[11566,207448,43472,4270,260567,314940]};

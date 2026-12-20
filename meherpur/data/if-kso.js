@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kso"]={"ksodiram":[32200],"ksote":[32607],"ksos":[480817]};

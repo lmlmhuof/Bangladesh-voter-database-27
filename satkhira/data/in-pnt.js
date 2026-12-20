@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:pnt"]={"pntu":[1244785]};

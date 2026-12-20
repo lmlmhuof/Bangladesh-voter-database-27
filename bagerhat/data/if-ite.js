@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ite"]={"itemodin":[13466],"itekar":[701533]};

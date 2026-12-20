@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:dag"]={"dago":[279831],"dagi":[424428,27052,529642,108050,189903],"dagubala":[772741],"dagu":[884637]};

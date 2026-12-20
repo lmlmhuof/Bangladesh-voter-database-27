@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:bro"]={"brojesbor":[49599,649375],"broj":[151888,84885,330714,3,2518],"broksapod":[160726,128],"brojolal":[173588],"brojobasi":[236181,333295],"brojopupal":[462482],"brojobolob":[570993],"brojen":[572650,122422,4500,624,86707,11,62,2,1361,39754,200],"brojendr":[699251,204],"brojokisor":[825444]};

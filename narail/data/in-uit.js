@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:uit"]={"uita":[607312,71549]};

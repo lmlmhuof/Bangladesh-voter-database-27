@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ola"]={"olakin":[252847],"olayet":[485193,109317]};

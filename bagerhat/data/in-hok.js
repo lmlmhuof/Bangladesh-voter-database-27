@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:hok"]={"hoker":[470990,359446],"hokomiya":[1335030]};

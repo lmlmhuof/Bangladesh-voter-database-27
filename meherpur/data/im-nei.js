@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:nei"]={"neijan":[109968,4],"neimon":[316043],"neiton":[344029,109545]};

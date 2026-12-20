@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tag"]={"tagobir":[385993,143684]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pus"]={"pusu":[40838,518034],"pusn":[323976]};

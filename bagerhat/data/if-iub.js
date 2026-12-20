@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:iub"]={"iub":[337300,493317,32080,143523]};

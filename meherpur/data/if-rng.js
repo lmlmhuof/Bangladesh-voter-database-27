@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rng"]={"rnglala":[196685],"rnglal":[283413],"rng":[335766],"rngbokos":[390370,4]};

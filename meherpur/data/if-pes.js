@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pes"]={"peson":[291092],"pesokar":[412614,15],"pesa":[505183],"pesol":[528410,8,2,178]};

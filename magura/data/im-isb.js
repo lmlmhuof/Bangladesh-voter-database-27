@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:isb"]={"isbori":[16129,71494,448],"isbor":[65723,390684,314089],"isbar":[70777],"isbomoni":[562325,8]};

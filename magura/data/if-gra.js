@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gra"]={"grapi":[281438],"gram":[787795]};

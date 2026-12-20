@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:kup"]={"kupat":[158773,308595,579100]};

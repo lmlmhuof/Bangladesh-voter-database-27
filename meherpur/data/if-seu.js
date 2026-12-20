@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:seu"]={"seu":[31703,35458,110844,65644,187181],"seud":[578133]};

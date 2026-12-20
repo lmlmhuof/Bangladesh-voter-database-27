@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:pel"]={"pelen":[343651],"pelika":[479444],"pelima":[577550]};

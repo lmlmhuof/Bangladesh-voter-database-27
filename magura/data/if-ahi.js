@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ahi"]={"ahid":[13208,402450],"ahir":[129908],"ahidul":[228544,389601,136210],"ahinur":[349400],"ahidur":[415668],"ahidar":[449849],"ahirudi":[458675],"ahidujaman":[497877],"ahim":[604071,8845]};

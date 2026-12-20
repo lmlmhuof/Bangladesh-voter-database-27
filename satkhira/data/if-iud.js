@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:iud"]={"iud":[289413,71670,2414],"iudali":[600115]};

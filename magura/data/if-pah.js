@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pah"]={"pahidul":[142875],"pahar":[276257,258640],"pahan":[576066]};

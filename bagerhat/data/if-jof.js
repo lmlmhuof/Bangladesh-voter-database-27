@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:jof"]={"jofur":[19088,1529,311882,267903,24669,18299,1225],"jofir":[121563],"joforul":[179009],"jofodin":[250180],"jofor":[370569,31292,59372],"jofol":[379689],"jofiludin":[379790],"jofolur":[437443],"jofirul":[564411],"jofajel":[585860],"jofolek":[609219]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:kog"]={"kogen":[71320,282374,21474,60490,45244,83391]};

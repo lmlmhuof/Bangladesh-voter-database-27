@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:mse"]={"mses":[342375],"msed":[346384,152843,45171,102090,171432]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ege"]={"egen":[261240],"egefaj":[1079877]};

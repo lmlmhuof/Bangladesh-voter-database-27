@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:efa"]={"efayetunesa":[142163],"efayatun":[188568],"efayatunesa":[250939]};

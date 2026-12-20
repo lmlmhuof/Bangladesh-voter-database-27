@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ogj"]={"ogjat":[195783,12346]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dam"]={"dam":[71794,48049,384774],"damond":[174385],"damodin":[249064,1517,26924],"damul":[252795,2],"damolot":[262116],"damudin":[404076,2],"damodi":[404316]};

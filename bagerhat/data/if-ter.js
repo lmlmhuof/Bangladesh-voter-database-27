@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ter"]={"terajur":[674339],"terofan":[1324077]};

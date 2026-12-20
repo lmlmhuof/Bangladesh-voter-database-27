@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:feg"]={"feguram":[450205,3532]};

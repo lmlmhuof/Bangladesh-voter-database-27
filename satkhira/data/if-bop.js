@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:bop"]={"bopiroth":[180567],"bopresbor":[217559],"bopod":[249983,174393,88997,2,9790,173431,10396,125444,13,36,2674,185123],"bopesosondr":[284122],"bopendr":[970506]};

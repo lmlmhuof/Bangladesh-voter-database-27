@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:loj"]={"lojibor":[577853,3991],"lojibar":[581024,98290]};

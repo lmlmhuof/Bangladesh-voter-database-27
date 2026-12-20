@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:tig"]={"tigul":[702671]};

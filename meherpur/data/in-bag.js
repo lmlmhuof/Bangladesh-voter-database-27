@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:bag"]={"bagobot":[136253],"baga":[167419],"bagosi":[196012,2,2,71,2,2,2,144,85,45,28],"bager":[269184],"bagu":[318906,146414],"bagjonesa":[334631],"bagoral":[352568],"bagodadi":[406418],"bagolul":[423235],"bagjoman":[442089],"bagj":[505932,80241],"bagani":[525987,552],"bag":[531854]};

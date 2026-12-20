@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:urm"]={"urmutulah":[203724],"urmol":[343203,1460,138851]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:jir"]={"jiron":[51644],"jiren":[62762],"jir":[164676,665762],"jiru":[262843,355553,230499],"jirafodi":[488737],"jirulah":[610411],"jirula":[610478],"jirap":[729987],"jiromiy":[735810],"jirimio":[735999],"jirajotul":[810904],"jirul":[984683,6415,289402,9431],"jirab":[1058813],"jirur":[1289144]};

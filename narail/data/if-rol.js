@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rol"]={"rolbitri":[53714],"rolbas":[87134],"rolful":[117911],"rol":[218448],"roldbip":[275084],"rolsad":[528089]};

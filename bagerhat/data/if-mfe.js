@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:mfe"]={"mfer":[834337]};

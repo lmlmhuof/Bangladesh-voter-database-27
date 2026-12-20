@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tak"]={"takoladar":[127931],"takobirujaman":[218498,136],"takosirujaman":[218627,57],"takosiru":[218794],"takim":[248319,1423,12,947072,22727],"takulodar":[320393],"takimudin":[496131],"takodir":[551017,14747,160,138369,437,180883],"takosir":[565970,424],"takibar":[644448],"takuya":[758094],"takon":[822386],"takolukodar":[1322838]};

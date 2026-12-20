@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:hul"]={"hul":[503838,28],"huladar":[874847,94321,39121]};

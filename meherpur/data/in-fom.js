@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:fom"]={"fomodin":[122027,15175,320881],"fomeda":[298200,9756]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:aga"]={"agah":[200130],"agason":[276364,6372,14704,297285],"agamon":[298492],"agasun":[608096],"agalon":[659697],"agantin":[806077],"agapit":[824600]};

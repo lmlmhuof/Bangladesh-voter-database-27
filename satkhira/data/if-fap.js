@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fap"]={"fapor":[946824],"faporudin":[947660,745,432,1984]};

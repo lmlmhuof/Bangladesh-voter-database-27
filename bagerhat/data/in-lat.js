@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:lat"]={"latub":[374693],"latofur":[674673],"latumiya":[820339],"latifa":[1161190]};

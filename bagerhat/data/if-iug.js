@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:iug"]={"iugul":[1072020,4,174,6]};

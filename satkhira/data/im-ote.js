@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ote"]={"otejan":[546603,519509],"ote":[1038109,61647]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:eho"]={"ehosan":[186131,1270,31837,147717,18,409,13,118459],"ehosanul":[201676,8586,2540,9230,197468],"ehosanur":[221187],"ehosanujaman":[495241]};

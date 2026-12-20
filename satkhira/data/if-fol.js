@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fol"]={"folindr":[122462],"fola":[256161],"foli":[778376],"folen":[939578],"folatun":[947204],"folu":[971072]};

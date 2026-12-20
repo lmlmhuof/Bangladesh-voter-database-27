@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ty"]={"ty":[1090061]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:her"]={"heren":[13688],"herondr":[161675],"herajotulah":[170309,15744],"herajotulja":[172789,25],"hera":[197471,155585],"heromot":[239709,397653],"heron":[266054,56709,251656,30179],"heramon":[325200],"herajotula":[339267],"heraj":[376386],"herangir":[377377]};

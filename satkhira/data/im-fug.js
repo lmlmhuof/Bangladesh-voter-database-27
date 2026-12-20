@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:fug"]={"fugodi":[61143,746079]};

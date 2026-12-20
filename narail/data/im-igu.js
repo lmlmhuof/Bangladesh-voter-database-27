@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:igu"]={"igul":[655079,12562,12747]};

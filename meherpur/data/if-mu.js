@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:mu"]={"mu":[157034,37065]};

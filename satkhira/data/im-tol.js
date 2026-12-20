@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tol"]={"tola":[151357,149165],"tolosi":[195194,942520],"tolasi":[222282,794983],"tolopoti":[424637],"tolusi":[489670],"tolja":[496766],"tolodasi":[752956],"toli":[820392,222766],"toloksomoni":[864791],"tolagi":[1030863],"tolibala":[1043156]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ata"]={"atamon":[69201,163,8,2,41],"atar":[87382,55901,277144,233352],"atarun":[428107],"ataur":[479353]};

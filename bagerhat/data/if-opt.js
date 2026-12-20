@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:opt"]={"optab":[778031],"optap":[1199536]};

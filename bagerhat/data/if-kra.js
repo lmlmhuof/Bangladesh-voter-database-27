@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kra"]={"kramot":[258608,586024,107662,117430,190313,91919]};

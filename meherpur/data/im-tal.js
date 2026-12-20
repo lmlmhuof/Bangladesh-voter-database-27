@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tal"]={"talimon":[11068,718,136728],"taleman":[71763],"talukodar":[198717,299960,17266,4938,1366],"talejan":[220358],"talotanur":[310854]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:auf"]={"auf":[405193],"aufika":[966871]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:leo"]={"leokat":[25010,38880,224,578,85095,95182,192122],"leokot":[82366,205860]};

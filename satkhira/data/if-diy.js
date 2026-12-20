@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:diy"]={"diyanot":[58138,211087,656825],"diyan":[303520],"diyar":[358774],"diyanat":[832324,93337,351,1352]};

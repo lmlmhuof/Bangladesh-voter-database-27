@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ite"]={"itekarujaman":[504496,63,417,37]};

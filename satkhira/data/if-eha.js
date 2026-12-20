@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:eha"]={"ehasok":[21237,8],"ehajar":[157293],"ehak":[509667,317558],"ehab":[710313,547,81311,196368],"ehasanul":[775236],"ehanulu":[780821],"ehaya":[847059,182374,686,218],"ehajudin":[914912],"ehasanur":[975168],"ehar":[1300405]};

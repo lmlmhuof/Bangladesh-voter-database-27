@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dek"]={"dekobonath":[488667],"dekonath":[1128434]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:eto"]={"etobar":[226935,827056],"etobor":[277356,694313]};

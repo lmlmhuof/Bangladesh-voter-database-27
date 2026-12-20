@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lor"]={"lorens":[267882,70,215245,367,21877,7142,10831]};

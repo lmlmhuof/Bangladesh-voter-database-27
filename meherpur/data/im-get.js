@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:get"]={"getu":[221660,2,282190],"geta":[360750]};

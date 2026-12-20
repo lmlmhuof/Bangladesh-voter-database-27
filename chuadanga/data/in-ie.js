@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ie"]={"ie":[292584]};

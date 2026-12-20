@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ert"]={"ertajul":[988995,186]};

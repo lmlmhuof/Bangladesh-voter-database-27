@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:iyo"]={"iyokub":[13404,498966,443953],"iyosin":[324244,239466,223129,92419,160154,70415],"iyokubobar":[369750],"iyon":[850331],"iyosiya":[927631],"iyor":[1075261],"iyodali":[1344720,1]};

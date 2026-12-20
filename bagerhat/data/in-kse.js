@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:kse"]={"ksepi":[371802],"ksetri":[865744,7185]};

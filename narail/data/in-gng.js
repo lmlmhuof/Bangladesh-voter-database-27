@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:gng"]={"gnga":[181725,1285,77621,99607,4442,289870],"gnges":[338579]};

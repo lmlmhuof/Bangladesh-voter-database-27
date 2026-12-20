@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:igu"]={"igul":[238,57087,2,49647,14,20,29905,325224],"igulojan":[48641,243211],"igun":[136917],"igungl":[142673]};

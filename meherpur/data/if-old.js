@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:old"]={"oldam":[488324,145]};

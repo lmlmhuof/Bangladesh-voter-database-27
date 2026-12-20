@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ept"]={"eptekar":[175974],"eptar":[748161],"eptefajul":[1007088]};

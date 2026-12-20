@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ust"]={"usta":[433722,40]};

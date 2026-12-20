@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tir"]={"tironath":[15670,32162,11984,144322],"tiron":[29676],"tir":[42295],"tirth":[64714],"tirinath":[118211],"tirthobasi":[177594],"tironoth":[294870],"tirar":[482980]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:bes"]={"best":[8834],"beso":[152976],"besu":[167872,349925],"besomoni":[169093],"besar":[531388],"besa":[545084,30670]};

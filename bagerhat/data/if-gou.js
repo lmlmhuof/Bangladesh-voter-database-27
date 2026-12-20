@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gou"]={"gour":[254029,114005,752790,38245,10,120],"gouropod":[256297]};

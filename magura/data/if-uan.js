@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:uan"]={"uan":[170075,58491,32791]};

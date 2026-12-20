@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ago"]={"agor":[31849,5008,128213,10918],"agobul":[85471],"agojor":[108233],"agostin":[250934,16908],"agonik":[258260],"agojogar":[294124],"agorojan":[355655],"agomoni":[401411,182948],"agomon":[564460]};

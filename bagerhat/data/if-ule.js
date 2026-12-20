@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ule"]={"ulendronath":[524727],"ulendr":[1217595]};

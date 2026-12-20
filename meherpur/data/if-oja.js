@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:oja"]={"ojat":[29387],"ojahed":[119793],"ojahal":[132594,1122],"ojahar":[138401],"ojaj":[276912],"ojajed":[300148],"ojajel":[431448],"ojares":[561482]};

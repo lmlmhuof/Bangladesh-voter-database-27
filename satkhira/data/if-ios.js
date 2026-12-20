@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ios"]={"iosop":[1105931]};

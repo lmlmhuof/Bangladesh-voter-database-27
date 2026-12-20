@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kta"]={"ktaher":[1276250]};

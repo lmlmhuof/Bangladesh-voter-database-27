@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:geo"]={"geokumari":[1139655]};

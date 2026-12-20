@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kia"]={"kiatab":[551602]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:gab"]={"gaboriyel":[699101],"gabriyel":[787704]};

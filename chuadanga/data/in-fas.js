@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:fas"]={"fasal":[146489,73435,566873,41773],"fasekon":[336081],"fasekun":[400683],"fasabih":[488405],"fasida":[609086],"fasiya":[696214],"fasul":[727674],"fasona":[758022],"fasoma":[928439]};

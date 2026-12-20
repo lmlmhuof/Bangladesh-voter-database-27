@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:hit"]={"hitu":[218043,273685,257873],"hitangsu":[255466,23720,255570],"hitolar":[278409,17095,27685,481381],"hitendronath":[767137]};

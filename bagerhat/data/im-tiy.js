@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tiy"]={"tiye":[1815,2,17,13],"tiya":[2017,449906,131083],"tiyesi":[102799],"tiyasa":[153420],"tiyom":[717502],"tiyebun":[1287346]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:nog"]={"nogor":[119361,350831],"nogen":[195940,157730,81961,128783]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pof"]={"pofolu":[5110,288],"pofar":[1098059]};

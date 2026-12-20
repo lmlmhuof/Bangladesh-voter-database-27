@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ida"]={"idat":[183981],"idar":[243742,9900,481496,369,2,2]};

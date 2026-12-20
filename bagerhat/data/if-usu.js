@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:usu"]={"usub":[74315,870085],"usup":[75098],"usuf":[619455],"usum":[1133889],"usut":[1256763]};

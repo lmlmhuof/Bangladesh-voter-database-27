@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:agi"]={"agin":[698132,2037]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:bei"]={"beisi":[1309385,13,6]};

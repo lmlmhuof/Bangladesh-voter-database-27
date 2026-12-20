@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tif"]={"tifar":[3469,990],"tifaj":[313575],"tifur":[515091]};

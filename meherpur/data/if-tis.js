@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tis"]={"tisarodin":[495282],"tisodin":[499621,30746,15556,2667,7813,11315,12331,5083]};

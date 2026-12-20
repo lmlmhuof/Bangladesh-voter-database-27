@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:bae"]={"baeman":[71335,95400]};

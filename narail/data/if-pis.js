@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pis"]={"pisokar":[182849,25577,446199],"pisu":[373259,202160],"pisarudin":[604068]};

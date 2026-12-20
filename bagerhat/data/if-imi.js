@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:imi"]={"imin":[387499,51893],"imir":[878935]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:hae"]={"haelador":[147406],"haeladar":[1075338,105590,94019]};

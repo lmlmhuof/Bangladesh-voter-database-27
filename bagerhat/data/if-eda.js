@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:eda"]={"edar":[89554,2,766,708,2,233517,495571],"edarudin":[99297],"edayet":[331656],"eda":[907855]};

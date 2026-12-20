@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:png"]={"pngkoj":[183574,456531],"pngki":[938994]};

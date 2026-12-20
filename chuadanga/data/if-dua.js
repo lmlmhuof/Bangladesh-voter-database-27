@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dua"]={"duat":[657737],"dua":[934102]};

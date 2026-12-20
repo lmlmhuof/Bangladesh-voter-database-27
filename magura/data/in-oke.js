@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:oke"]={"okela":[9112],"okel":[129895],"okeya":[207256,46667,25297]};

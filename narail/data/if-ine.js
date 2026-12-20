@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ine"]={"inesem":[246627],"inem":[255872,130065,210071,73785]};

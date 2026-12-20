@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:heg"]={"hegu":[192126,216]};

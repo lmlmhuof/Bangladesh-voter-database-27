@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:amb"]={"ambik":[211769,129802],"ambor":[219548],"ambar":[352896],"ambiyat":[583667,11]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:eli"]={"elim":[22500,400770,152,46],"elid":[73106,322666,100],"eli":[324460],"eliyar":[453415]};

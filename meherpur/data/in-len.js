@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:len"]={"lena":[1843],"lenosi":[176872,179748],"lentu":[367789]};

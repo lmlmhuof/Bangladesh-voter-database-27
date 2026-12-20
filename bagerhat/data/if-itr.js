@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:itr"]={"itrip":[914528],"itrup":[1059866]};

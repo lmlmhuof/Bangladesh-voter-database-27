@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:siu"]={"siu":[165003,33135],"sium":[529055,13451]};

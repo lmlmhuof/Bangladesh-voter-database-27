@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:0su"]={"0sukur":[559398]};

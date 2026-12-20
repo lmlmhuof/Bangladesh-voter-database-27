@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:fim"]={"fimila":[172709],"fimi":[559884,16247],"fima":[1184901,760]};

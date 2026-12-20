@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:eul"]={"eul":[244431,123]};

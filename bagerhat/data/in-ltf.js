@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ltf"]={"ltfar":[17269,1232480],"ltfunesa":[493303],"ltfanesa":[524487],"ltfun":[569951,66169,610864],"ltfor":[579499,398774],"ltfa":[1178331],"ltfunonesa":[1313759]};

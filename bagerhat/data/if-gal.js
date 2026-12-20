@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gal"]={"galib":[425661,422,225209,10,490574],"gali":[536293],"galodar":[1211295]};

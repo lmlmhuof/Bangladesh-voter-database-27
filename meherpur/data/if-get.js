@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:get"]={"getali":[236505,6],"geta":[499168,5621]};

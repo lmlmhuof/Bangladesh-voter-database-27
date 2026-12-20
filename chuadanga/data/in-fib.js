@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:fib"]={"fibar":[224867,515182,247150]};

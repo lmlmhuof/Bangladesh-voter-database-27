@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tum"]={"tumambar":[1050816],"tumbar":[1066180],"tumij":[1335409]};

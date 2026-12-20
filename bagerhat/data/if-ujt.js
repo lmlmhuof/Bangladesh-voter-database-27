@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ujt"]={"ujt":[67596,713034,54468,248829,240668],"ujtali":[1291173]};

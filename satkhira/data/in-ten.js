@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ten"]={"tenupod":[38257],"tena":[829684,203301],"teni":[1180857,49681,48866]};

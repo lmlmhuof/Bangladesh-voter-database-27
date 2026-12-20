@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:hef"]={"hefojur":[193430,20,20769,6469,107187,5334,129759,115353],"hefojulah":[287272,106726,12904],"hefojul":[329801,54564],"hefoju":[331748],"hefojula":[417742]};

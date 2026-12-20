@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:fun"]={"funi":[228591,388847],"funojuri":[259385],"funoturi":[317590],"funu":[661451],"funo":[673778]};

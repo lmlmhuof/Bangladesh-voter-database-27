@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:odo"]={"odot":[175091,64244],"odotj":[1218376]};

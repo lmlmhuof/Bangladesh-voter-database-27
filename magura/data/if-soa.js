@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:soa"]={"soar":[69184,61761],"soadhuri":[640062]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:opi"]={"opijel":[19178],"opijodin":[531179],"opij":[531799,2013],"opi":[533342]};

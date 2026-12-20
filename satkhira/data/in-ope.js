@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ope"]={"oper":[97814],"opel":[478368],"open":[707093],"opes":[867946],"opelindu":[1135374]};

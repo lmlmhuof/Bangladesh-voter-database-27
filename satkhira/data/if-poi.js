@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:poi"]={"poit":[717077,8019,27890,2,4,2041,362,843,110]};

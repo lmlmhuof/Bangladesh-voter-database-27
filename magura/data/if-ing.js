@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ing"]={"ingosup":[259470],"ingrej":[289029,101440,173441],"ingul":[499543,33581]};

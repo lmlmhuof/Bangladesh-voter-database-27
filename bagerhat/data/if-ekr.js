@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ekr"]={"ekramul":[236505,320900,606885,105572],"ekram":[1040881,134143]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:bit"]={"bitul":[11823,356245,302123],"bitabdi":[28610],"bitu":[199986],"bitol":[252849],"bithari":[328416],"bit":[357599,285699],"bithan":[561478],"bitan":[602306],"biton":[808944]};

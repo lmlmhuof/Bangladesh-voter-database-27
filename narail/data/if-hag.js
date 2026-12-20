@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:hag"]={"hagu":[57613,86648,282755,368,1420,49068],"hagulal":[177965]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lad"]={"ladar":[887649,128222,22759,7667],"ladim":[950335]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fin"]={"finarul":[11118,686,463,215475],"finarodin":[135908],"finaj":[190699,26,48,2526],"finat":[192437,4],"finah":[226409],"finodin":[231693],"fini":[267810],"finona":[388774],"fintaj":[423093]};

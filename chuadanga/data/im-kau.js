@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kau"]={"kausari":[159981,561,8300,408663],"kausar":[217080,38940,379927,515],"kauli":[821296]};

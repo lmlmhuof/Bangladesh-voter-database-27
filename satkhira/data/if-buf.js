@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:buf"]={"bufat":[1037267]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:hin"]={"hindal":[203288],"hingul":[360939],"hinosan":[388840],"hinde":[834372],"hings":[981470]};

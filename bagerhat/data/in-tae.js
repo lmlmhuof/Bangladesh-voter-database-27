@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:tae"]={"taeba":[809987]};

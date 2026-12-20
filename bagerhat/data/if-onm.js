@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:onm"]={"onmoda":[722644],"onmath":[1098010],"onmat":[1098367]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ota"]={"otal":[12513,667582,455],"otarodin":[193754],"otab":[741429]};

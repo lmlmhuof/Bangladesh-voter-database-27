@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:gel"]={"gelijan":[559682],"gelejan":[661298],"gelapi":[721999,282571],"geleman":[725924,151318],"gelo":[855608,115709,112007,225707,52],"gelu":[965471],"gelojan":[1046811]};

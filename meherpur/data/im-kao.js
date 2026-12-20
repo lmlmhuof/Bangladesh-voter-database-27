@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kao"]={"kaosaron":[118384,174806],"kaoyaton":[428655],"kaosar":[485358,703]};

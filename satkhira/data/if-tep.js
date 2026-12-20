@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tep"]={"tepu":[274337],"tepali":[995382],"tepa":[1004168]};

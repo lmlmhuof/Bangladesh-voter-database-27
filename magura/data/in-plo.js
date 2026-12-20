@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:plo"]={"plota":[320398,361504]};

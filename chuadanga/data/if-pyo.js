@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pyo"]={"pyojodin":[992930]};

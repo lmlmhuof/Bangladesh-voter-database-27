@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:utr"]={"utriarani":[367827],"utria":[524695,32]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:leg"]={"legobad":[315397],"legobar":[374433],"legina":[590586]};

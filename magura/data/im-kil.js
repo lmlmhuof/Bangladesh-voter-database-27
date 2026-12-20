@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kil"]={"kila":[62381,2,46],"kilafot":[258572]};

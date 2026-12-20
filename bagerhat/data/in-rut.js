@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:rut"]={"ruthi":[76433,136479,274253,28298,216025],"ruthina":[131863],"rutob":[201611],"rutba":[704322],"ruth":[735108],"rut":[741461],"rutbatur":[1189881]};

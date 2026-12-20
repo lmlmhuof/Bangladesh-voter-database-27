@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fib"]={"fibar":[42413,738854],"fibor":[691375,16]};

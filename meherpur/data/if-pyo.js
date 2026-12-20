@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pyo"]={"pyotulah":[47551,508805,1],"pyotula":[556358]};

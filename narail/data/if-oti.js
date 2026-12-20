@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:oti"]={"otiyar":[15837,2734,135592,222162,136418],"otindr":[162103,84,2,127204,5148],"otikay":[266074,2],"otindronath":[294543,417],"otikrom":[540494,109070]};

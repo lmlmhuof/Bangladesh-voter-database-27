@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lis"]={"lisu":[398957,31012,220180],"lisar":[555397],"lisumiya":[639922]};

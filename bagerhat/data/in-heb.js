@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:heb"]={"hebab":[177212],"heba":[212858,782369],"heboruljah":[247791],"heborula":[248685],"heborulah":[251015,13799],"hebojor":[251384],"hebojur":[294570,389362],"hebojo":[336132],"hebojula":[608445],"hebajot":[697837],"hebol":[731460,24122,80145]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gis"]={"gisodin":[101710,128457,40271],"gisudin":[133009,8264,233426],"gisirudin":[490406]};

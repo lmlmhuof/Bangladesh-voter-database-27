@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:rau"]={"raufun":[24560,380229,319604,259061,336539,1],"rauhiya":[89912,179014],"rausin":[97486],"raufujaman":[334596],"raufur":[336834],"rauf":[340524,353197],"rausun":[490520],"raut":[960790],"raufa":[1009970],"rauful":[1089857,144]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nue"]={"nuematin":[1330101,1]};

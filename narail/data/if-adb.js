@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:adb"]={"adbul":[172315,266219,143446],"adbit":[349726],"adbus":[576158],"adbitj":[617427]};

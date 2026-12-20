@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:obu"]={"oburon":[9219,532952],"obula":[141686,54836,100631]};

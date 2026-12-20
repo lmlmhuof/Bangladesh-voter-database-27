@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:aof"]={"aofar":[42561,99713,45655],"aofan":[160991,397681]};

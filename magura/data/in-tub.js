@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:tub"]={"tubi":[328],"tuba":[26556,174850,6283,18830,297744,12280,85131],"tubarek":[369032,185707],"tubaj":[674484],"tuboriya":[734398]};

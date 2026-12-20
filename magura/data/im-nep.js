@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:nep"]={"nepora":[505136],"nepurul":[521948],"nepali":[827177]};

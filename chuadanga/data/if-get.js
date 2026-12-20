@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:get"]={"getuya":[32256,22,2,518,196229],"gete":[747586]};

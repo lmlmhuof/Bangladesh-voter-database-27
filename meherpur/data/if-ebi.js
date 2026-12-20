@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ebi"]={"ebiemkamal":[38136],"ebiem":[109285,56139,27765,21672,7079,2028,18,4,181,317572,22,120,32,1125,21121],"ebiemasadul":[218648],"ebiemfiroj":[220676],"ebiemkayorujaman":[223988],"ebi":[381105,161751]};

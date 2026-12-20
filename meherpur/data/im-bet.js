@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:bet"]={"betejan":[9511,536424,12278,27762,168],"betoya":[101646,9578,95770,114,15357,95316],"betujan":[141961],"beteson":[155913],"betiron":[198169],"bet":[212023],"betoli":[396289],"betoron":[556998]};

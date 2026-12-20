@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:let"]={"letunojira":[9211,133043,110214,9211,134249],"letunojiyara":[9536],"letunojila":[21733]};

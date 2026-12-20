@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:din"]={"dinubala":[39000],"dinar":[195469],"dinu":[249265,449049,115851,2,10],"dinojira":[283844],"dinara":[316850,63707,148965,337947],"dinajopoti":[319398],"dina":[350497,90103,205266,8265,291836,6],"dinari":[354841,180,2,506],"dini":[376170],"dinarojadi":[582847],"dinajadi":[643240],"dinomoni":[696054,3019],"dinaton":[776159]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ma"]={"ma":[223674,115295,78385]};

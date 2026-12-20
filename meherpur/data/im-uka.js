@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:uka"]={"ukaton":[47415,97771,74,188,433,310,693,9,2,63]};

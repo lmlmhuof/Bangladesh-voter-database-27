@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:gin"]={"gin":[337644,589891],"gini":[613744,84499,132246]};

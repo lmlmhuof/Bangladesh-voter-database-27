@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:elo"]={"eloken":[7125],"elobar":[98564,314164,1865,12,2],"elohi":[146454,599045,100107],"elomur":[202804],"elomel":[239760],"elom":[551299],"elofajel":[703890,49165,1305],"elofaj":[719558],"elofajil":[752650],"elofojel":[754512]};

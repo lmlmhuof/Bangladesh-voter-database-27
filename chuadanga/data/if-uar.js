@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:uar"]={"uar":[712037,77,868]};

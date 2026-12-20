@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:dik"]={"dikobasi":[71983,1009,222207],"diku":[178327,192228]};

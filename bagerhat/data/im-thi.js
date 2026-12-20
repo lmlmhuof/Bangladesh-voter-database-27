@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:thi"]={"thikadar":[14377,771,425768,8662,14708,257980,4107],"thikodar":[315749],"thiyeri":[399845],"thiri":[1152852]};

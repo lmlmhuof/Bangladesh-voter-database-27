@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:naf"]={"nafijur":[2043],"nafiul":[7122],"nafosar":[86723,175026],"nafejodin":[124168,7040],"nafej":[124239,164985,640],"nafijodin":[127274,162859],"nafoj":[131111],"nafij":[131151,65,84684,73961],"nafiur":[179423],"nafikul":[227729],"nafirul":[251270,625,91290,118340],"nafejodi":[296623],"nafijul":[333570],"nafajul":[479754]};

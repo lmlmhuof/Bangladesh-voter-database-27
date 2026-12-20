@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:osp"]={"osporita":[267175],"ospori":[556168,282]};

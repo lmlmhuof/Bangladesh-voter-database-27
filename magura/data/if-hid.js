@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:hid"]={"hidayet":[1298,174446,149855,28,84,57769,97897,219102,14779,60303],"hidayetul":[41698],"hidar":[138933]};

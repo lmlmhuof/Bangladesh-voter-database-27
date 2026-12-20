@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gak"]={"gakoji":[976065],"gak":[1293747,716,2]};

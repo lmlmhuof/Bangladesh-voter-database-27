@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lol"]={"lolit":[142268,290858,88475,1152],"lolosad":[440040],"lolita":[521603]};

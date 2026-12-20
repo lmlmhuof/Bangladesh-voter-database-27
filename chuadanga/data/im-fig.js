@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:fig"]={"figodana":[321079,534]};

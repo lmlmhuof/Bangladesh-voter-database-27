@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:taf"]={"tafijul":[57782],"tafotodin":[71603],"tafajul":[90025],"tafosodin":[152940,7666,6502],"tafosir":[176880],"tafikul":[258872,27,45,190,198228,40782],"tafel":[408784]};

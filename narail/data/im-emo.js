@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:emo"]={"emoroja":[167551,128],"emokina":[380394],"emotara":[437276],"emoratun":[484934,3702,804],"emodad":[492416],"emoti":[621027]};

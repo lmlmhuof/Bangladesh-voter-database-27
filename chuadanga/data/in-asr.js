@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:asr"]={"asrita":[7086,652492],"asrorup":[80042],"asraful":[80768,146399,16740,33771,201888,249656,2432,96481,311,156285],"asrafujaman":[99308,868057],"asra":[147279],"asrafun":[320678],"asrof":[420902],"asromoni":[491740],"asrafi":[602302],"asraf":[698000],"asrafunesa":[787249],"asrab":[964351]};

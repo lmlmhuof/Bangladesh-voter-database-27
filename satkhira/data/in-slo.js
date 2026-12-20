@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:slo"]={"slosil":[155885],"slota":[550962]};

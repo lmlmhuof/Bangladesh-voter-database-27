@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dut"]={"dutiram":[189563,131914],"dut":[249819],"dutor":[267963,5720,2,2]};

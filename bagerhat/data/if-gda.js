@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gda"]={"gdasoron":[1346990]};

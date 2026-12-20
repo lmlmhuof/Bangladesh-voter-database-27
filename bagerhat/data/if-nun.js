@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nun"]={"nungral":[457116,66],"nun":[474396],"nundu":[652147,9412],"nunul":[1072611]};

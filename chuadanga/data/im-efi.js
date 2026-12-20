@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:efi"]={"efiron":[129562,35261]};

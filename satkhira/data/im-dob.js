@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:dob"]={"dobura":[84809,54542],"dobiyan":[99653],"dobijan":[278791],"dobirononesa":[358899],"dobiron":[374785,107995,235330],"dobi":[509081,322311],"dobu":[545016],"doberon":[580115],"dobela":[831304],"doboki":[987949],"dobola":[1018937],"dobanti":[1084823],"dobegom":[1321533,1],"dobala":[1334140]};

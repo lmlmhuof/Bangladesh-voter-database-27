@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:art"]={"arth":[400262],"arthi":[455529,184124],"art":[597532]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:opo"]={"opores":[359889,2104,25135],"oponond":[380506]};
